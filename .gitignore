@@ -219,25 +219,49 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+###############################################################################
+###############################################################################
+###############################################################################
+
+# general
+*.err
+*.inp
+*.in
+*.log
+*.out
+*.sh
 
 # turbomole
 alpha
 auxbasis
 basis
 beta
+control
 energy
 gradient
 mos
+tmp.input
 
 # orca
-orca*
+*.densities
+*.densitiesinfo
+*.engrad
+*.gbw
+*.property.txt
+
+# dispersion
+.D3BJ
+.D4
+.D5
+.EDISP
 
 # other
-*.inp
-*.out
 .RMSD
+*.lock*
 
-# copied geometries in method dirs
+# copied files in method dirs
 */*/*/coord
 */*/*/*.xyz
-
+*/*/*/.CHRG
+*/*/*/.SYM
+*/*/*/.UHF

@@ -5,11 +5,7 @@
 # Neese/Valeev CBS extrapolation
 # TightPNO settings (ORCA 4.0)
 # reaction 5 and 37: CCSD(T)/aug-cc-pwCVTZ
-if [ -z "$TMER" ]; then
-  tmer=tmer2++
-else
-  tmer=$TMER
-fi
+tmer=${TMER:-tmer2++}
 
 f=$1       # Method name (name of subdirectory containing energy/coordinate files)
 w=${2:-0}  # Method index (defaults to 0: turbomole energy file)
